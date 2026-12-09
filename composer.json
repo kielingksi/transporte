@@ -7,12 +7,8 @@
     "license": "MIT",
     "require": {
         "php": "^8.2",
-        "jeroennoten/laravel-adminlte": "3.15",
         "laravel/framework": "^12.0",
-        "laravel/tinker": "^2.10.1",
-        "maatwebsite/excel": "^3.1",
-        "phpoffice/phpspreadsheet": "^1.30",
-        "smalot/pdfparser": "^2.12"
+        "laravel/tinker": "^2.10.1"
     },
     "require-dev": {
         "fakerphp/faker": "^1.23",
@@ -28,10 +24,7 @@
             "App\\": "app/",
             "Database\\Factories\\": "database/factories/",
             "Database\\Seeders\\": "database/seeders/"
-        },
-        "files": [
-            "app/Core/Helpers/helpers.php"
-        ]
+        }
     },
     "autoload-dev": {
         "psr-4": {

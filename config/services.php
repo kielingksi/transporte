@@ -38,10 +38,7 @@ return [
     'whatsapp' => [
         'token' => env('WHATSAPP_TOKEN'),
         'phone_number_id' => env('WHATSAPP_PHONE_NUMBER_ID'),
-        'api_version' => env('WHATSAPP_API_VERSION', 'v21.0'),
-        'evolution_url' => env('WHATSAPP_EVOLUTION_URL'),
-        'evolution_instance' => env('WHATSAPP_EVOLUTION_INSTANCE'),
-        'evolution_key' => env('WHATSAPP_EVOLUTION_APIKEY'),
+        'versao' => env('WHATSAPP_GRAPH_VERSION', 'v21.0'),
     ],
 
 ];

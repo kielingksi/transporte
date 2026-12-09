@@ -1,6 +1,6 @@
 <?php
 
-use App\Shared\Models\User;
+use App\Models\User;
 
 return [
 
@@ -40,7 +40,7 @@ return [
     'guards' => [
         'web' => [
             'driver' => 'session',
-            'provider' => 'colaboradores',
+            'provider' => 'users',
         ],
     ],
 
@@ -62,11 +62,6 @@ return [
     */
 
     'providers' => [
-        'colaboradores' => [
-            'driver' => 'eloquent',
-            'model' => App\Shared\Models\Colaborador::class,
-        ],
-
         'users' => [
             'driver' => 'eloquent',
             'model' => env('AUTH_MODEL', User::class),
